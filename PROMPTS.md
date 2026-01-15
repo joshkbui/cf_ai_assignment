@@ -1,0 +1,1 @@
+For this assignment, I utilized Google Gemini to assist with the initial project scaffolding. Specifically, I used AI to generate the class structure for the chatbot and to implement the interaction loop that handles user input and memory storage. I reviewed and verified the code to ensure it met the requirements for state management and workflow execution.
